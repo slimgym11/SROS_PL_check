@@ -6,7 +6,7 @@ import os
 import ipaddress
 
 
-from credentials_helper import load_credentials # type: ignore
+from credentials_helper import load_credentials
 from netmiko import ConnectHandler
 
 
